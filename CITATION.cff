@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite the version you used."
+type: software
+license: MIT
+title: "Depression-to-Inlet Runoff Routing"
+version: "0.1.0"
+authors:
+  - family-names: Techapinyawat
+    given-names: Lapone
+  - family-names: Zhang
+    given-names: Hua
+abstract: >-
+  Depression-to-Inlet Runoff Routing (DIRR) delineates inlet subcatchments,
+  identifies connections among surface depressions and simulates runoff
+  delivered to stormwater inlets. An optional SWMM interface routes inlet
+  inflows through a pipe network.
+keywords:
+  - urban hydrology
+  - rainfall-runoff modelling
+  - depression storage
+  - stormwater drainage
+  - SWMM
