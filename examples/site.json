@@ -1,0 +1,60 @@
+{
+  "dem": "dem.csv",
+  "cell_m": 2,
+  "cover": "cover.csv",
+  "buildings": "buildings.csv",
+  "kfs_mm_h": 9.5,
+  "outlets": [
+    {
+      "id": "west",
+      "row": 13,
+      "col": 6,
+      "width_m": 0.55,
+      "crest_m": 0.005
+    },
+    {
+      "id": "east",
+      "row": 13,
+      "col": 20,
+      "width_m": 0.5,
+      "crest_m": 0.004
+    }
+  ],
+  "roofs": [
+    {
+      "id": "roof1a",
+      "building": 1,
+      "eave_row": 3,
+      "eave_col": 14,
+      "row": 4,
+      "col": 13,
+      "roof_times_s": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ]
+    },
+    {
+      "id": "roof1b",
+      "building": 1,
+      "eave_row": 3,
+      "eave_col": 19,
+      "row": 4,
+      "col": 20,
+      "roof_times_s": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ]
+    }
+  ],
+  "parameters": {
+    "infer_secondary": true,
+    "surface_dt_s": 3.75,
+    "inlet_area_m2": 0.08
+  }
+}
